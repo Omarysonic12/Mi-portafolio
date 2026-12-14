@@ -1,5 +1,5 @@
 import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/material';
-import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 
 function Navbar() {
@@ -52,8 +52,8 @@ function Navbar() {
           <Button sx={{color: '1f2440'}}>Inicio</Button>
           <Button sx={{color: '1f2440'}}>Quien soy yo </Button>
           <Button sx={{color: '1f2440'}}>Servicio</Button>
-          <Button sx={{color: '1f2440'}}>Tecnologias</Button>
-          <Button sx={{color: '1f2440'}}>Proyectos</Button>
+          <Button component={Link} to="/Tecnologias" variant='contained' sx={{color: '1f2440'}}>Tecnologias</Button>
+          <Button component={Link} to="/Proyectos" variant="contained" sx={{color: '1f2440'}}>Proyectos</Button>
 
 
 

@@ -1,5 +1,6 @@
 import { Box, Button, Card, Typography } from "@mui/material";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
+import { Link } from "react-router-dom";
 
 function Proyectos(){
     return(
@@ -41,7 +42,7 @@ function Proyectos(){
                    }}>
                     Algunos trabajos que he realizado
                 </Typography>
-                <Button variant="contained" sx={{
+                <Button component={Link} to="/Proyectos" variant="contained" sx={{
                     position:{ md:"absolute" },
                     right:0,
                     top:10,
@@ -51,7 +52,7 @@ function Proyectos(){
                     fontWeight:"bold",
                     px:3
                 }}>
-                    Ver todos →
+                    Ver mas →
                 </Button>
             </Box>
 
