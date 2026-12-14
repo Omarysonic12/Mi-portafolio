@@ -1,11 +1,13 @@
 import{Box,Button,colors,Container,Typography} from '@mui/material';
 import TextField from '@mui/material/TextField';
 
+
 function Hero(){
     return(
 
         <Box sx={{
-            minHeight:"520PX",
+            position:"relative",
+            minHeight:"600PX",
             display:"flex",
             alignItems:"center",
             backgroundColor:"#f7f7ff",
@@ -17,14 +19,19 @@ function Hero(){
                     alignItems:"center",
                     gap:6
                 }}>
-                    <Typography variant="h4"
+                   
+                    <Typography variant="h2"
                     sx={{
                         color:"#000",
                         fontWeight:"bold",
                         letterSpacing:3
                         
                     }}>Desarrolla.<br></br>
-                       Crea.Inpira
+                       Crea.
+                       <Box component="span"
+                       sx={{
+                        color:"#90d5ff"
+                       }}>  Inpira.</Box>
                     </Typography>
                 </Box>
 
@@ -66,6 +73,18 @@ function Hero(){
 
                     }}>Connect </Button>
                     </Box>
+
+                 <Box component="img" src="/img/computadora.png" alt='computadora we'
+                 sx={{
+                    position:"absolute",
+                    top:"0",
+                    right:0,
+                    width:"55%",
+                    height:"100",
+                    objectFit:"contain",
+                    objectPosition:"right center"
+                    
+                 }}></Box>
                 
             </Container>
         </Box>
