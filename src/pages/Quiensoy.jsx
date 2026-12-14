@@ -3,7 +3,7 @@ import{Box,Button,colors,Container,Typography} from '@mui/material';
 function Quiensoy(){
     return(
         <Box sx={{
-            minHeight:"520px",
+            minHeight:"150px",
             display:"flex",
             alignItems:"center",
             backgroundColor:"#f7f7f7",
